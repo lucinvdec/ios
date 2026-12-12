@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+.ios001{
+  font-family: Google Sans;
+  font-size: 15px;
+  line-height : 1.6;
+  color: #fff;
+  text-align: justify;
+}
+
+.ios002{
+  width: fit-content;
+  min-width: 450px;
+  max-width: 750px;
+  margin: auto;
+  border: 1px solid #404040;
+  border-radius: 8px;
+  background:#000;
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
+
+.ios003{
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  margin-top: 13px;
+  margin-left: 13px;
+}
+
+.ios004{
+  width: 11px;
+  aspect-ratio: 1/1;
+  border: 1px solid #953936;
+  background:#f55e5a;
+  border-radius: 100px;
+}
+
+.ios005{
+  width: 11px;
+  aspect-ratio: 1/1;
+  border: 1px solid #ad7f27;
+  background:#f3b43a;
+  border-radius: 100px;
+}
+
+.ios006{
+  width: 11px;
+  aspect-ratio: 1/1;
+  border: 1px solid #1a7e2b;
+  background:#23c53e;
+  border-radius: 100px;
+}
+
+.ios007{
+  padding: 30px 50px 30px 50px;
+}
+
+.ios008{
+  border-left: 2px solid #777;
+  padding-left: 10px;
+  color: #555;
+  margin-top: 15px;
+}
+
+.ios009{
+  font-size: 25px;
+  text-align: center;
+  color: #ffffff;
+  box-sizing: border-box;
+  padding: 10px 20px;
+  margin-top: 20px;
+  text-shadow: 0 0 23px #ffe8dd;
+}
+
+.ios010{
+  width: fit-content;
+  margin-top: 25px;
+  background: #8B0000;
+  border-radius: 5px;
+  padding: 0px 5px;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
