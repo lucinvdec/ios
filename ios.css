@@ -70,13 +70,13 @@
   box-sizing: border-box;
   padding: 10px 20px;
   margin-top: 20px;
-  text-shadow: 0 0 23px #ffe8dd;
+  text-shadow: 0 0 23px var(--colortxsd);
 }
 
 .ios010{
   width: fit-content;
   margin-top: 25px;
-  background: #8B0000;
+  background: var(--colorbgsh);
   border-radius: 5px;
   padding: 0px 5px;
   font-size: 17px;
